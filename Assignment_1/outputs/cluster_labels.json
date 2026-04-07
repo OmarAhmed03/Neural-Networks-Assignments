@@ -1,0 +1,1968 @@
+{
+  "dataset_path": "Assignment_1/data/Indian_Digits_Train",
+  "n_clusters": 40,
+  "labeled_clusters": {
+    "0": 2,
+    "1": 1,
+    "2": 0,
+    "3": 3,
+    "4": 5,
+    "5": 9,
+    "6": 9,
+    "7": 2,
+    "8": 8,
+    "9": 7,
+    "10": 4,
+    "11": 3,
+    "12": 0,
+    "13": 6,
+    "14": 5,
+    "15": 1,
+    "16": 1,
+    "17": 4,
+    "18": 8,
+    "19": 4,
+    "20": 7,
+    "21": 2,
+    "22": 5,
+    "23": 3,
+    "24": 8,
+    "25": 3,
+    "26": 6,
+    "27": 5,
+    "28": 7,
+    "29": 2,
+    "30": 7,
+    "31": 6,
+    "32": 4,
+    "33": 9,
+    "34": 4,
+    "35": 6,
+    "36": 5,
+    "37": 0,
+    "38": 9,
+    "39": 6
+  },
+  "assignments": [
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1012.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1017.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/111.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1140.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1145.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1167.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1224.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1255.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1366.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/139.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1423.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1431.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/10000.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1032.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1072.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1073.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1169.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1171.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1173.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1186.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1198.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1201.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1213.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1230.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1004.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1030.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1133.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1154.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1187.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/121.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1343.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1381.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1386.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1402.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/146.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1501.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1006.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1038.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1091.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1094.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/110.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1143.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1163.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1166.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1211.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1329.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1358.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1596.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1121.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1137.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1218.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1262.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1305.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1312.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1349.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1418.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1486.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1492.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1499.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1521.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1003.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1009.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1093.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1097.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1126.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1134.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1149.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1155.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1156.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1160.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1181.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1226.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1021.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1051.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1087.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1152.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1195.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1241.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1256.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1272.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1327.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1332.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1372.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1409.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1039.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1098.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1119.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1129.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/119.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1291.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1385.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1413.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1428.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1450.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1487.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1568.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1054.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1086.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1120.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1135.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1142.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1161.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1219.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1222.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1233.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1261.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1267.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1271.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1033.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1041.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1059.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1080.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1136.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1189.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1202.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1297.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1344.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1375.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1407.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1427.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1101.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1107.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1111.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1157.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1165.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/120.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1359.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1370.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/144.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1465.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1472.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1585.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1020.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1046.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/108.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1083.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1141.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1146.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/130.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1399.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1405.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1425.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1438.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1510.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1002.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1007.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1027.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1031.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1045.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1048.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1050.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1052.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1063.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/109.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1125.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1220.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1000.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1011.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1026.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1138.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1179.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1209.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1238.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1243.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1246.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1266.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1324.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1350.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/10.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1013.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1068.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1150.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1172.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1229.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1306.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1421.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1559.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1640.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1739.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1740.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1035.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1055.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/106.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1070.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1076.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1078.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1079.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1174.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1178.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1268.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1317.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/132.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1049.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1053.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1066.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1067.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1077.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1100.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1118.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1132.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1151.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1214.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1240.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1269.bmp",
+      "label": 1
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1014.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1023.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1040.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/105.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1105.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1122.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1164.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1194.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1206.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1276.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1419.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1433.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/102.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1062.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1064.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1103.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/112.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1159.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1182.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1184.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1239.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/125.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1250.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1286.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/100.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1175.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1190.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1223.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1248.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1258.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1292.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/135.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1398.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1453.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1530.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1612.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1028.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1034.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1037.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1158.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1180.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1253.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1254.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1263.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1284.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1313.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1356.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1387.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/114.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1191.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1232.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1298.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/140.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1406.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1426.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1434.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1467.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/152.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/164.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1658.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1005.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1123.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1170.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1188.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/12.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1212.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1216.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1283.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1373.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1417.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/145.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1508.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1081.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1089.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1112.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1131.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1153.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1168.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1208.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1247.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1264.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1274.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/136.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1437.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1019.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1022.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1024.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1084.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1088.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1092.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1102.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/118.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1225.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1260.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1303.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1308.bmp",
+      "label": 8
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1036.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1047.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1075.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1115.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1116.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1147.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1199.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1204.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1227.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1235.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/126.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1278.bmp",
+      "label": 3
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/11.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1114.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/115.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/116.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1215.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1252.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1294.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1300.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1302.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1307.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1361.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1397.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1056.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1060.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1099.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1128.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1130.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1177.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1348.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1463.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/155.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1626.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1671.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1732.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1058.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1069.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1106.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/142.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1458.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1494.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1527.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1557.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1567.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1594.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1602.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1614.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/104.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1113.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1185.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1210.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1221.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1228.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1257.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1265.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1290.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1295.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1304.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1341.bmp",
+      "label": 2
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1104.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1193.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1288.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/13.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/138.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1382.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1389.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1404.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1460.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1474.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1553.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1572.bmp",
+      "label": 7
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1025.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1176.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1203.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1207.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/123.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1231.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/124.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1320.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1321.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1326.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1511.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1617.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1029.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1043.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1071.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1096.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1139.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1144.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/117.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1183.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1205.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/127.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1270.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1374.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1016.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/103.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1197.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/122.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1331.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1376.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1495.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/150.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1586.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1599.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1651.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1681.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1001.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1200.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1217.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1237.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1245.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1316.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1318.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1319.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1364.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1466.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/149.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1503.bmp",
+      "label": 4
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1008.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/101.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/107.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1148.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1196.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1259.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1309.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1470.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1520.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1556.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1782.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1890.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1010.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1042.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1090.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1108.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1124.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1127.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/129.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1301.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/134.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1347.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1353.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1368.bmp",
+      "label": 5
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1015.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1044.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1057.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1065.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1082.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1085.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1117.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1162.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1192.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1323.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1336.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1338.bmp",
+      "label": 0
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1061.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1074.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1095.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/113.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1388.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1403.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1445.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1541.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1543.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1549.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1600.bmp",
+      "label": 9
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1018.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1109.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1110.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1251.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1479.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1544.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/161.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1627.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1642.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/1643.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/173.bmp",
+      "label": 6
+    },
+    {
+      "filename": "Assignment_1/data/Indian_Digits_Train/178.bmp",
+      "label": 6
+    }
+  ]
+}

@@ -1,0 +1,5260 @@
+{
+  "updated_at": "2026-04-03T21:14:03Z",
+  "labels": [
+    {
+      "index": 8,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9.bmp",
+      "label": 1
+    },
+    {
+      "index": 9,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/10.bmp",
+      "label": 5
+    },
+    {
+      "index": 36,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/37.bmp",
+      "label": 4
+    },
+    {
+      "index": 37,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/38.bmp",
+      "label": 1
+    },
+    {
+      "index": 38,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/39.bmp",
+      "label": 7
+    },
+    {
+      "index": 49,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/50.bmp",
+      "label": 9
+    },
+    {
+      "index": 56,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/57.bmp",
+      "label": 1
+    },
+    {
+      "index": 60,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/61.bmp",
+      "label": 4
+    },
+    {
+      "index": 66,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/67.bmp",
+      "label": 4
+    },
+    {
+      "index": 89,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/90.bmp",
+      "label": 5
+    },
+    {
+      "index": 100,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/101.bmp",
+      "label": 6
+    },
+    {
+      "index": 101,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/102.bmp",
+      "label": 8
+    },
+    {
+      "index": 103,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/104.bmp",
+      "label": 2
+    },
+    {
+      "index": 117,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/118.bmp",
+      "label": 8
+    },
+    {
+      "index": 130,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/131.bmp",
+      "label": 1
+    },
+    {
+      "index": 133,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/134.bmp",
+      "label": 5
+    },
+    {
+      "index": 147,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/148.bmp",
+      "label": 7
+    },
+    {
+      "index": 152,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/153.bmp",
+      "label": 9
+    },
+    {
+      "index": 158,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/159.bmp",
+      "label": 2
+    },
+    {
+      "index": 160,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/161.bmp",
+      "label": 6
+    },
+    {
+      "index": 187,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/188.bmp",
+      "label": 5
+    },
+    {
+      "index": 189,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/190.bmp",
+      "label": 5
+    },
+    {
+      "index": 190,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/191.bmp",
+      "label": 5
+    },
+    {
+      "index": 198,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/199.bmp",
+      "label": 0
+    },
+    {
+      "index": 209,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/210.bmp",
+      "label": 2
+    },
+    {
+      "index": 223,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/224.bmp",
+      "label": 7
+    },
+    {
+      "index": 231,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/232.bmp",
+      "label": 6
+    },
+    {
+      "index": 243,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/244.bmp",
+      "label": 3
+    },
+    {
+      "index": 250,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/251.bmp",
+      "label": 5
+    },
+    {
+      "index": 263,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/264.bmp",
+      "label": 9
+    },
+    {
+      "index": 266,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/267.bmp",
+      "label": 7
+    },
+    {
+      "index": 283,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/284.bmp",
+      "label": 8
+    },
+    {
+      "index": 286,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/287.bmp",
+      "label": 6
+    },
+    {
+      "index": 298,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/299.bmp",
+      "label": 0
+    },
+    {
+      "index": 317,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/318.bmp",
+      "label": 4
+    },
+    {
+      "index": 325,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/326.bmp",
+      "label": 5
+    },
+    {
+      "index": 357,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/358.bmp",
+      "label": 4
+    },
+    {
+      "index": 371,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/372.bmp",
+      "label": 3
+    },
+    {
+      "index": 405,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/406.bmp",
+      "label": 8
+    },
+    {
+      "index": 406,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/407.bmp",
+      "label": 6
+    },
+    {
+      "index": 439,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/440.bmp",
+      "label": 5
+    },
+    {
+      "index": 449,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/450.bmp",
+      "label": 0
+    },
+    {
+      "index": 465,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/466.bmp",
+      "label": 6
+    },
+    {
+      "index": 473,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/474.bmp",
+      "label": 4
+    },
+    {
+      "index": 502,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/503.bmp",
+      "label": 7
+    },
+    {
+      "index": 558,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/559.bmp",
+      "label": 5
+    },
+    {
+      "index": 577,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/578.bmp",
+      "label": 4
+    },
+    {
+      "index": 593,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/594.bmp",
+      "label": 5
+    },
+    {
+      "index": 602,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/603.bmp",
+      "label": 1
+    },
+    {
+      "index": 605,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/606.bmp",
+      "label": 2
+    },
+    {
+      "index": 615,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/616.bmp",
+      "label": 5
+    },
+    {
+      "index": 630,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/631.bmp",
+      "label": 3
+    },
+    {
+      "index": 648,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/649.bmp",
+      "label": 2
+    },
+    {
+      "index": 652,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/653.bmp",
+      "label": 5
+    },
+    {
+      "index": 685,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/686.bmp",
+      "label": 2
+    },
+    {
+      "index": 687,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/688.bmp",
+      "label": 8
+    },
+    {
+      "index": 695,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/696.bmp",
+      "label": 8
+    },
+    {
+      "index": 701,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/702.bmp",
+      "label": 6
+    },
+    {
+      "index": 711,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/712.bmp",
+      "label": 6
+    },
+    {
+      "index": 715,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/716.bmp",
+      "label": 4
+    },
+    {
+      "index": 716,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/717.bmp",
+      "label": 2
+    },
+    {
+      "index": 731,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/732.bmp",
+      "label": 7
+    },
+    {
+      "index": 740,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/741.bmp",
+      "label": 9
+    },
+    {
+      "index": 789,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/790.bmp",
+      "label": 8
+    },
+    {
+      "index": 790,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/791.bmp",
+      "label": 1
+    },
+    {
+      "index": 796,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/797.bmp",
+      "label": 8
+    },
+    {
+      "index": 806,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/807.bmp",
+      "label": 9
+    },
+    {
+      "index": 811,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/812.bmp",
+      "label": 8
+    },
+    {
+      "index": 817,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/818.bmp",
+      "label": 1
+    },
+    {
+      "index": 820,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/821.bmp",
+      "label": 5
+    },
+    {
+      "index": 826,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/827.bmp",
+      "label": 3
+    },
+    {
+      "index": 850,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/851.bmp",
+      "label": 3
+    },
+    {
+      "index": 869,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/870.bmp",
+      "label": 5
+    },
+    {
+      "index": 905,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/906.bmp",
+      "label": 5
+    },
+    {
+      "index": 906,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/907.bmp",
+      "label": 5
+    },
+    {
+      "index": 907,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/908.bmp",
+      "label": 2
+    },
+    {
+      "index": 925,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/926.bmp",
+      "label": 5
+    },
+    {
+      "index": 930,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/931.bmp",
+      "label": 6
+    },
+    {
+      "index": 935,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/936.bmp",
+      "label": 3
+    },
+    {
+      "index": 949,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/950.bmp",
+      "label": 7
+    },
+    {
+      "index": 960,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/961.bmp",
+      "label": 2
+    },
+    {
+      "index": 965,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/966.bmp",
+      "label": 5
+    },
+    {
+      "index": 974,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/975.bmp",
+      "label": 1
+    },
+    {
+      "index": 978,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/979.bmp",
+      "label": 7
+    },
+    {
+      "index": 988,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/989.bmp",
+      "label": 6
+    },
+    {
+      "index": 1001,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1002.bmp",
+      "label": 0
+    },
+    {
+      "index": 1006,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1007.bmp",
+      "label": 0
+    },
+    {
+      "index": 1012,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1013.bmp",
+      "label": 5
+    },
+    {
+      "index": 1015,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1016.bmp",
+      "label": 9
+    },
+    {
+      "index": 1028,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1029.bmp",
+      "label": 4
+    },
+    {
+      "index": 1041,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1042.bmp",
+      "label": 5
+    },
+    {
+      "index": 1055,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1056.bmp",
+      "label": 5
+    },
+    {
+      "index": 1075,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1076.bmp",
+      "label": 1
+    },
+    {
+      "index": 1084,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1085.bmp",
+      "label": 0
+    },
+    {
+      "index": 1085,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1086.bmp",
+      "label": 8
+    },
+    {
+      "index": 1089,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1090.bmp",
+      "label": 5
+    },
+    {
+      "index": 1143,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1144.bmp",
+      "label": 4
+    },
+    {
+      "index": 1145,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1146.bmp",
+      "label": 3
+    },
+    {
+      "index": 1147,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1148.bmp",
+      "label": 6
+    },
+    {
+      "index": 1149,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1150.bmp",
+      "label": 5
+    },
+    {
+      "index": 1177,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1178.bmp",
+      "label": 1
+    },
+    {
+      "index": 1185,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1186.bmp",
+      "label": 1
+    },
+    {
+      "index": 1187,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1188.bmp",
+      "label": 9
+    },
+    {
+      "index": 1203,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1204.bmp",
+      "label": 3
+    },
+    {
+      "index": 1213,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1214.bmp",
+      "label": 1
+    },
+    {
+      "index": 1217,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1218.bmp",
+      "label": 5
+    },
+    {
+      "index": 1225,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1226.bmp",
+      "label": 9
+    },
+    {
+      "index": 1228,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1229.bmp",
+      "label": 5
+    },
+    {
+      "index": 1235,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1236.bmp",
+      "label": 0
+    },
+    {
+      "index": 1259,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1260.bmp",
+      "label": 8
+    },
+    {
+      "index": 1277,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1278.bmp",
+      "label": 3
+    },
+    {
+      "index": 1288,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1289.bmp",
+      "label": 0
+    },
+    {
+      "index": 1295,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1296.bmp",
+      "label": 8
+    },
+    {
+      "index": 1304,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1305.bmp",
+      "label": 5
+    },
+    {
+      "index": 1311,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1312.bmp",
+      "label": 5
+    },
+    {
+      "index": 1314,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1315.bmp",
+      "label": 0
+    },
+    {
+      "index": 1330,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1331.bmp",
+      "label": 9
+    },
+    {
+      "index": 1331,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1332.bmp",
+      "label": 9
+    },
+    {
+      "index": 1339,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1340.bmp",
+      "label": 1
+    },
+    {
+      "index": 1353,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1354.bmp",
+      "label": 8
+    },
+    {
+      "index": 1364,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1365.bmp",
+      "label": 3
+    },
+    {
+      "index": 1369,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1370.bmp",
+      "label": 4
+    },
+    {
+      "index": 1381,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1382.bmp",
+      "label": 7
+    },
+    {
+      "index": 1386,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1387.bmp",
+      "label": 7
+    },
+    {
+      "index": 1392,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1393.bmp",
+      "label": 8
+    },
+    {
+      "index": 1399,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1400.bmp",
+      "label": 5
+    },
+    {
+      "index": 1418,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1419.bmp",
+      "label": 4
+    },
+    {
+      "index": 1422,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1423.bmp",
+      "label": 2
+    },
+    {
+      "index": 1424,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1425.bmp",
+      "label": 3
+    },
+    {
+      "index": 1449,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1450.bmp",
+      "label": 2
+    },
+    {
+      "index": 1453,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1454.bmp",
+      "label": 2
+    },
+    {
+      "index": 1460,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1461.bmp",
+      "label": 5
+    },
+    {
+      "index": 1476,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1477.bmp",
+      "label": 5
+    },
+    {
+      "index": 1480,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1481.bmp",
+      "label": 1
+    },
+    {
+      "index": 1486,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1487.bmp",
+      "label": 2
+    },
+    {
+      "index": 1516,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1517.bmp",
+      "label": 8
+    },
+    {
+      "index": 1520,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1521.bmp",
+      "label": 5
+    },
+    {
+      "index": 1521,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1522.bmp",
+      "label": 0
+    },
+    {
+      "index": 1527,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1528.bmp",
+      "label": 0
+    },
+    {
+      "index": 1557,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1558.bmp",
+      "label": 0
+    },
+    {
+      "index": 1562,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1563.bmp",
+      "label": 1
+    },
+    {
+      "index": 1570,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1571.bmp",
+      "label": 5
+    },
+    {
+      "index": 1576,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1577.bmp",
+      "label": 3
+    },
+    {
+      "index": 1582,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1583.bmp",
+      "label": 4
+    },
+    {
+      "index": 1587,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1588.bmp",
+      "label": 2
+    },
+    {
+      "index": 1592,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1593.bmp",
+      "label": 3
+    },
+    {
+      "index": 1602,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1603.bmp",
+      "label": 1
+    },
+    {
+      "index": 1605,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1606.bmp",
+      "label": 3
+    },
+    {
+      "index": 1609,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1610.bmp",
+      "label": 8
+    },
+    {
+      "index": 1614,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1615.bmp",
+      "label": 2
+    },
+    {
+      "index": 1615,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1616.bmp",
+      "label": 5
+    },
+    {
+      "index": 1621,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1622.bmp",
+      "label": 2
+    },
+    {
+      "index": 1622,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1623.bmp",
+      "label": 1
+    },
+    {
+      "index": 1635,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1636.bmp",
+      "label": 3
+    },
+    {
+      "index": 1652,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1653.bmp",
+      "label": 3
+    },
+    {
+      "index": 1661,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1662.bmp",
+      "label": 1
+    },
+    {
+      "index": 1663,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1664.bmp",
+      "label": 5
+    },
+    {
+      "index": 1665,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1666.bmp",
+      "label": 5
+    },
+    {
+      "index": 1675,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1676.bmp",
+      "label": 0
+    },
+    {
+      "index": 1678,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1679.bmp",
+      "label": 8
+    },
+    {
+      "index": 1679,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1680.bmp",
+      "label": 3
+    },
+    {
+      "index": 1680,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1681.bmp",
+      "label": 9
+    },
+    {
+      "index": 1684,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1685.bmp",
+      "label": 4
+    },
+    {
+      "index": 1691,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1692.bmp",
+      "label": 1
+    },
+    {
+      "index": 1695,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1696.bmp",
+      "label": 2
+    },
+    {
+      "index": 1710,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1711.bmp",
+      "label": 0
+    },
+    {
+      "index": 1716,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1717.bmp",
+      "label": 1
+    },
+    {
+      "index": 1724,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1725.bmp",
+      "label": 1
+    },
+    {
+      "index": 1728,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1729.bmp",
+      "label": 9
+    },
+    {
+      "index": 1744,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1745.bmp",
+      "label": 9
+    },
+    {
+      "index": 1750,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1751.bmp",
+      "label": 4
+    },
+    {
+      "index": 1756,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1757.bmp",
+      "label": 2
+    },
+    {
+      "index": 1765,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1766.bmp",
+      "label": 1
+    },
+    {
+      "index": 1767,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1768.bmp",
+      "label": 7
+    },
+    {
+      "index": 1773,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1774.bmp",
+      "label": 4
+    },
+    {
+      "index": 1774,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1775.bmp",
+      "label": 9
+    },
+    {
+      "index": 1780,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1781.bmp",
+      "label": 4
+    },
+    {
+      "index": 1785,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1786.bmp",
+      "label": 5
+    },
+    {
+      "index": 1805,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1806.bmp",
+      "label": 1
+    },
+    {
+      "index": 1814,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1815.bmp",
+      "label": 8
+    },
+    {
+      "index": 1845,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1846.bmp",
+      "label": 3
+    },
+    {
+      "index": 1862,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1863.bmp",
+      "label": 2
+    },
+    {
+      "index": 1875,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1876.bmp",
+      "label": 6
+    },
+    {
+      "index": 1888,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1889.bmp",
+      "label": 2
+    },
+    {
+      "index": 1921,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1922.bmp",
+      "label": 7
+    },
+    {
+      "index": 1932,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1933.bmp",
+      "label": 9
+    },
+    {
+      "index": 1936,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1937.bmp",
+      "label": 3
+    },
+    {
+      "index": 1942,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1943.bmp",
+      "label": 1
+    },
+    {
+      "index": 1955,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1956.bmp",
+      "label": 5
+    },
+    {
+      "index": 1957,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1958.bmp",
+      "label": 4
+    },
+    {
+      "index": 1961,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1962.bmp",
+      "label": 0
+    },
+    {
+      "index": 1980,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1981.bmp",
+      "label": 3
+    },
+    {
+      "index": 1983,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1984.bmp",
+      "label": 3
+    },
+    {
+      "index": 1984,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1985.bmp",
+      "label": 3
+    },
+    {
+      "index": 1995,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/1996.bmp",
+      "label": 1
+    },
+    {
+      "index": 2017,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2018.bmp",
+      "label": 5
+    },
+    {
+      "index": 2034,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2035.bmp",
+      "label": 5
+    },
+    {
+      "index": 2042,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2043.bmp",
+      "label": 5
+    },
+    {
+      "index": 2061,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2062.bmp",
+      "label": 2
+    },
+    {
+      "index": 2082,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2083.bmp",
+      "label": 1
+    },
+    {
+      "index": 2084,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2085.bmp",
+      "label": 1
+    },
+    {
+      "index": 2104,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2105.bmp",
+      "label": 9
+    },
+    {
+      "index": 2112,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2113.bmp",
+      "label": 1
+    },
+    {
+      "index": 2123,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2124.bmp",
+      "label": 3
+    },
+    {
+      "index": 2137,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2138.bmp",
+      "label": 1
+    },
+    {
+      "index": 2154,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2155.bmp",
+      "label": 5
+    },
+    {
+      "index": 2171,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2172.bmp",
+      "label": 8
+    },
+    {
+      "index": 2176,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2177.bmp",
+      "label": 6
+    },
+    {
+      "index": 2201,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2202.bmp",
+      "label": 5
+    },
+    {
+      "index": 2211,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2212.bmp",
+      "label": 1
+    },
+    {
+      "index": 2216,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2217.bmp",
+      "label": 6
+    },
+    {
+      "index": 2226,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2227.bmp",
+      "label": 7
+    },
+    {
+      "index": 2227,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2228.bmp",
+      "label": 7
+    },
+    {
+      "index": 2233,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2234.bmp",
+      "label": 4
+    },
+    {
+      "index": 2237,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2238.bmp",
+      "label": 9
+    },
+    {
+      "index": 2243,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2244.bmp",
+      "label": 6
+    },
+    {
+      "index": 2246,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2247.bmp",
+      "label": 3
+    },
+    {
+      "index": 2250,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2251.bmp",
+      "label": 3
+    },
+    {
+      "index": 2259,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2260.bmp",
+      "label": 5
+    },
+    {
+      "index": 2264,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2265.bmp",
+      "label": 0
+    },
+    {
+      "index": 2266,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2267.bmp",
+      "label": 5
+    },
+    {
+      "index": 2285,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2286.bmp",
+      "label": 1
+    },
+    {
+      "index": 2293,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2294.bmp",
+      "label": 9
+    },
+    {
+      "index": 2295,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2296.bmp",
+      "label": 1
+    },
+    {
+      "index": 2304,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2305.bmp",
+      "label": 1
+    },
+    {
+      "index": 2306,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2307.bmp",
+      "label": 9
+    },
+    {
+      "index": 2318,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2319.bmp",
+      "label": 9
+    },
+    {
+      "index": 2328,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2329.bmp",
+      "label": 4
+    },
+    {
+      "index": 2336,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2337.bmp",
+      "label": 6
+    },
+    {
+      "index": 2340,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2341.bmp",
+      "label": 1
+    },
+    {
+      "index": 2344,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2345.bmp",
+      "label": 1
+    },
+    {
+      "index": 2350,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2351.bmp",
+      "label": 7
+    },
+    {
+      "index": 2352,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2353.bmp",
+      "label": 1
+    },
+    {
+      "index": 2357,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2358.bmp",
+      "label": 5
+    },
+    {
+      "index": 2361,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2362.bmp",
+      "label": 9
+    },
+    {
+      "index": 2370,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2371.bmp",
+      "label": 4
+    },
+    {
+      "index": 2386,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2387.bmp",
+      "label": 3
+    },
+    {
+      "index": 2395,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2396.bmp",
+      "label": 2
+    },
+    {
+      "index": 2401,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2402.bmp",
+      "label": 5
+    },
+    {
+      "index": 2403,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2404.bmp",
+      "label": 8
+    },
+    {
+      "index": 2404,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2405.bmp",
+      "label": 2
+    },
+    {
+      "index": 2407,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2408.bmp",
+      "label": 6
+    },
+    {
+      "index": 2433,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2434.bmp",
+      "label": 9
+    },
+    {
+      "index": 2441,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2442.bmp",
+      "label": 0
+    },
+    {
+      "index": 2457,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2458.bmp",
+      "label": 8
+    },
+    {
+      "index": 2462,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2463.bmp",
+      "label": 0
+    },
+    {
+      "index": 2471,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2472.bmp",
+      "label": 0
+    },
+    {
+      "index": 2477,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2478.bmp",
+      "label": 6
+    },
+    {
+      "index": 2483,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2484.bmp",
+      "label": 8
+    },
+    {
+      "index": 2517,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2518.bmp",
+      "label": 6
+    },
+    {
+      "index": 2527,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2528.bmp",
+      "label": 2
+    },
+    {
+      "index": 2529,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2530.bmp",
+      "label": 9
+    },
+    {
+      "index": 2530,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2531.bmp",
+      "label": 5
+    },
+    {
+      "index": 2533,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2534.bmp",
+      "label": 9
+    },
+    {
+      "index": 2538,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2539.bmp",
+      "label": 6
+    },
+    {
+      "index": 2539,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2540.bmp",
+      "label": 9
+    },
+    {
+      "index": 2557,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2558.bmp",
+      "label": 5
+    },
+    {
+      "index": 2562,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2563.bmp",
+      "label": 1
+    },
+    {
+      "index": 2568,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2569.bmp",
+      "label": 1
+    },
+    {
+      "index": 2587,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2588.bmp",
+      "label": 7
+    },
+    {
+      "index": 2590,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2591.bmp",
+      "label": 4
+    },
+    {
+      "index": 2598,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2599.bmp",
+      "label": 2
+    },
+    {
+      "index": 2614,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2615.bmp",
+      "label": 2
+    },
+    {
+      "index": 2626,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2627.bmp",
+      "label": 4
+    },
+    {
+      "index": 2643,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2644.bmp",
+      "label": 3
+    },
+    {
+      "index": 2650,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2651.bmp",
+      "label": 3
+    },
+    {
+      "index": 2665,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2666.bmp",
+      "label": 4
+    },
+    {
+      "index": 2671,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2672.bmp",
+      "label": 8
+    },
+    {
+      "index": 2679,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2680.bmp",
+      "label": 7
+    },
+    {
+      "index": 2682,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2683.bmp",
+      "label": 3
+    },
+    {
+      "index": 2692,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2693.bmp",
+      "label": 3
+    },
+    {
+      "index": 2710,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2711.bmp",
+      "label": 2
+    },
+    {
+      "index": 2720,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2721.bmp",
+      "label": 2
+    },
+    {
+      "index": 2742,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2743.bmp",
+      "label": 0
+    },
+    {
+      "index": 2767,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2768.bmp",
+      "label": 1
+    },
+    {
+      "index": 2768,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2769.bmp",
+      "label": 4
+    },
+    {
+      "index": 2774,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2775.bmp",
+      "label": 4
+    },
+    {
+      "index": 2778,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2779.bmp",
+      "label": 3
+    },
+    {
+      "index": 2797,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2798.bmp",
+      "label": 9
+    },
+    {
+      "index": 2807,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2808.bmp",
+      "label": 4
+    },
+    {
+      "index": 2815,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2816.bmp",
+      "label": 4
+    },
+    {
+      "index": 2816,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2817.bmp",
+      "label": 9
+    },
+    {
+      "index": 2821,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2822.bmp",
+      "label": 9
+    },
+    {
+      "index": 2824,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2825.bmp",
+      "label": 2
+    },
+    {
+      "index": 2834,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2835.bmp",
+      "label": 0
+    },
+    {
+      "index": 2839,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2840.bmp",
+      "label": 9
+    },
+    {
+      "index": 2863,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2864.bmp",
+      "label": 5
+    },
+    {
+      "index": 2868,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2869.bmp",
+      "label": 5
+    },
+    {
+      "index": 2909,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2910.bmp",
+      "label": 3
+    },
+    {
+      "index": 2941,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2942.bmp",
+      "label": 3
+    },
+    {
+      "index": 2942,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2943.bmp",
+      "label": 0
+    },
+    {
+      "index": 2945,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2946.bmp",
+      "label": 7
+    },
+    {
+      "index": 2951,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2952.bmp",
+      "label": 6
+    },
+    {
+      "index": 2993,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2994.bmp",
+      "label": 1
+    },
+    {
+      "index": 3003,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3004.bmp",
+      "label": 9
+    },
+    {
+      "index": 3008,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3009.bmp",
+      "label": 6
+    },
+    {
+      "index": 3017,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3018.bmp",
+      "label": 4
+    },
+    {
+      "index": 3018,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3019.bmp",
+      "label": 1
+    },
+    {
+      "index": 3030,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3031.bmp",
+      "label": 5
+    },
+    {
+      "index": 3032,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3033.bmp",
+      "label": 9
+    },
+    {
+      "index": 3058,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3059.bmp",
+      "label": 2
+    },
+    {
+      "index": 3087,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3088.bmp",
+      "label": 3
+    },
+    {
+      "index": 3090,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3091.bmp",
+      "label": 2
+    },
+    {
+      "index": 3103,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3104.bmp",
+      "label": 3
+    },
+    {
+      "index": 3108,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3109.bmp",
+      "label": 6
+    },
+    {
+      "index": 3114,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3115.bmp",
+      "label": 5
+    },
+    {
+      "index": 3118,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3119.bmp",
+      "label": 2
+    },
+    {
+      "index": 3127,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3128.bmp",
+      "label": 7
+    },
+    {
+      "index": 3138,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3139.bmp",
+      "label": 4
+    },
+    {
+      "index": 3139,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3140.bmp",
+      "label": 2
+    },
+    {
+      "index": 3164,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3165.bmp",
+      "label": 0
+    },
+    {
+      "index": 3181,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3182.bmp",
+      "label": 4
+    },
+    {
+      "index": 3184,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3185.bmp",
+      "label": 9
+    },
+    {
+      "index": 3191,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3192.bmp",
+      "label": 4
+    },
+    {
+      "index": 3194,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3195.bmp",
+      "label": 9
+    },
+    {
+      "index": 3195,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3196.bmp",
+      "label": 7
+    },
+    {
+      "index": 3219,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3220.bmp",
+      "label": 0
+    },
+    {
+      "index": 3233,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3234.bmp",
+      "label": 3
+    },
+    {
+      "index": 3244,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3245.bmp",
+      "label": 7
+    },
+    {
+      "index": 3245,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3246.bmp",
+      "label": 3
+    },
+    {
+      "index": 3246,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3247.bmp",
+      "label": 3
+    },
+    {
+      "index": 3256,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3257.bmp",
+      "label": 7
+    },
+    {
+      "index": 3267,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3268.bmp",
+      "label": 4
+    },
+    {
+      "index": 3269,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3270.bmp",
+      "label": 5
+    },
+    {
+      "index": 3275,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3276.bmp",
+      "label": 7
+    },
+    {
+      "index": 3277,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3278.bmp",
+      "label": 3
+    },
+    {
+      "index": 3297,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3298.bmp",
+      "label": 6
+    },
+    {
+      "index": 3302,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3303.bmp",
+      "label": 1
+    },
+    {
+      "index": 3324,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3325.bmp",
+      "label": 4
+    },
+    {
+      "index": 3327,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3328.bmp",
+      "label": 7
+    },
+    {
+      "index": 3329,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3330.bmp",
+      "label": 0
+    },
+    {
+      "index": 3351,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3352.bmp",
+      "label": 7
+    },
+    {
+      "index": 3354,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3355.bmp",
+      "label": 2
+    },
+    {
+      "index": 3377,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3378.bmp",
+      "label": 2
+    },
+    {
+      "index": 3379,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3380.bmp",
+      "label": 2
+    },
+    {
+      "index": 3386,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3387.bmp",
+      "label": 6
+    },
+    {
+      "index": 3392,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3393.bmp",
+      "label": 8
+    },
+    {
+      "index": 3405,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3406.bmp",
+      "label": 3
+    },
+    {
+      "index": 3412,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3413.bmp",
+      "label": 5
+    },
+    {
+      "index": 3420,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3421.bmp",
+      "label": 6
+    },
+    {
+      "index": 3422,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3423.bmp",
+      "label": 3
+    },
+    {
+      "index": 3427,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3428.bmp",
+      "label": 5
+    },
+    {
+      "index": 3429,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3430.bmp",
+      "label": 1
+    },
+    {
+      "index": 3434,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3435.bmp",
+      "label": 9
+    },
+    {
+      "index": 3444,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3445.bmp",
+      "label": 5
+    },
+    {
+      "index": 3452,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3453.bmp",
+      "label": 2
+    },
+    {
+      "index": 3457,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3458.bmp",
+      "label": 7
+    },
+    {
+      "index": 3466,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3467.bmp",
+      "label": 9
+    },
+    {
+      "index": 3471,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3472.bmp",
+      "label": 7
+    },
+    {
+      "index": 3477,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3478.bmp",
+      "label": 5
+    },
+    {
+      "index": 3484,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3485.bmp",
+      "label": 7
+    },
+    {
+      "index": 3485,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3486.bmp",
+      "label": 4
+    },
+    {
+      "index": 3490,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3491.bmp",
+      "label": 9
+    },
+    {
+      "index": 3500,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3501.bmp",
+      "label": 7
+    },
+    {
+      "index": 3507,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3508.bmp",
+      "label": 8
+    },
+    {
+      "index": 3509,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3510.bmp",
+      "label": 7
+    },
+    {
+      "index": 3529,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3530.bmp",
+      "label": 4
+    },
+    {
+      "index": 3533,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3534.bmp",
+      "label": 3
+    },
+    {
+      "index": 3544,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3545.bmp",
+      "label": 2
+    },
+    {
+      "index": 3561,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3562.bmp",
+      "label": 1
+    },
+    {
+      "index": 3563,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3564.bmp",
+      "label": 2
+    },
+    {
+      "index": 3567,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3568.bmp",
+      "label": 9
+    },
+    {
+      "index": 3573,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3574.bmp",
+      "label": 3
+    },
+    {
+      "index": 3585,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3586.bmp",
+      "label": 6
+    },
+    {
+      "index": 3596,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3597.bmp",
+      "label": 7
+    },
+    {
+      "index": 3597,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3598.bmp",
+      "label": 7
+    },
+    {
+      "index": 3604,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3605.bmp",
+      "label": 4
+    },
+    {
+      "index": 3609,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3610.bmp",
+      "label": 9
+    },
+    {
+      "index": 3634,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3635.bmp",
+      "label": 9
+    },
+    {
+      "index": 3637,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3638.bmp",
+      "label": 1
+    },
+    {
+      "index": 3639,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3640.bmp",
+      "label": 7
+    },
+    {
+      "index": 3641,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3642.bmp",
+      "label": 5
+    },
+    {
+      "index": 3657,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3658.bmp",
+      "label": 5
+    },
+    {
+      "index": 3658,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3659.bmp",
+      "label": 5
+    },
+    {
+      "index": 3660,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3661.bmp",
+      "label": 1
+    },
+    {
+      "index": 3679,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3680.bmp",
+      "label": 6
+    },
+    {
+      "index": 3685,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3686.bmp",
+      "label": 4
+    },
+    {
+      "index": 3689,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3690.bmp",
+      "label": 5
+    },
+    {
+      "index": 3693,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3694.bmp",
+      "label": 2
+    },
+    {
+      "index": 3698,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3699.bmp",
+      "label": 4
+    },
+    {
+      "index": 3717,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3718.bmp",
+      "label": 5
+    },
+    {
+      "index": 3721,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3722.bmp",
+      "label": 4
+    },
+    {
+      "index": 3733,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3734.bmp",
+      "label": 5
+    },
+    {
+      "index": 3736,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3737.bmp",
+      "label": 3
+    },
+    {
+      "index": 3740,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3741.bmp",
+      "label": 5
+    },
+    {
+      "index": 3746,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3747.bmp",
+      "label": 6
+    },
+    {
+      "index": 3751,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3752.bmp",
+      "label": 2
+    },
+    {
+      "index": 3765,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3766.bmp",
+      "label": 1
+    },
+    {
+      "index": 3795,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3796.bmp",
+      "label": 4
+    },
+    {
+      "index": 3796,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3797.bmp",
+      "label": 8
+    },
+    {
+      "index": 3800,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3801.bmp",
+      "label": 0
+    },
+    {
+      "index": 3805,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3806.bmp",
+      "label": 3
+    },
+    {
+      "index": 3813,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3814.bmp",
+      "label": 6
+    },
+    {
+      "index": 3830,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3831.bmp",
+      "label": 0
+    },
+    {
+      "index": 3850,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3851.bmp",
+      "label": 1
+    },
+    {
+      "index": 3857,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3858.bmp",
+      "label": 5
+    },
+    {
+      "index": 3868,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3869.bmp",
+      "label": 1
+    },
+    {
+      "index": 3877,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3878.bmp",
+      "label": 3
+    },
+    {
+      "index": 3893,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3894.bmp",
+      "label": 3
+    },
+    {
+      "index": 3911,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3912.bmp",
+      "label": 4
+    },
+    {
+      "index": 3913,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3914.bmp",
+      "label": 6
+    },
+    {
+      "index": 3928,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3929.bmp",
+      "label": 2
+    },
+    {
+      "index": 3941,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3942.bmp",
+      "label": 5
+    },
+    {
+      "index": 3953,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3954.bmp",
+      "label": 7
+    },
+    {
+      "index": 3963,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3964.bmp",
+      "label": 9
+    },
+    {
+      "index": 3970,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3971.bmp",
+      "label": 5
+    },
+    {
+      "index": 3974,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3975.bmp",
+      "label": 6
+    },
+    {
+      "index": 3975,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3976.bmp",
+      "label": 9
+    },
+    {
+      "index": 3996,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/3997.bmp",
+      "label": 1
+    },
+    {
+      "index": 4006,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4007.bmp",
+      "label": 8
+    },
+    {
+      "index": 4008,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4009.bmp",
+      "label": 0
+    },
+    {
+      "index": 4039,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4040.bmp",
+      "label": 3
+    },
+    {
+      "index": 4052,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4053.bmp",
+      "label": 8
+    },
+    {
+      "index": 4064,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4065.bmp",
+      "label": 7
+    },
+    {
+      "index": 4065,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4066.bmp",
+      "label": 6
+    },
+    {
+      "index": 4068,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4069.bmp",
+      "label": 2
+    },
+    {
+      "index": 4080,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4081.bmp",
+      "label": 9
+    },
+    {
+      "index": 4092,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4093.bmp",
+      "label": 4
+    },
+    {
+      "index": 4103,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4104.bmp",
+      "label": 7
+    },
+    {
+      "index": 4112,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4113.bmp",
+      "label": 6
+    },
+    {
+      "index": 4121,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4122.bmp",
+      "label": 3
+    },
+    {
+      "index": 4146,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4147.bmp",
+      "label": 6
+    },
+    {
+      "index": 4158,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4159.bmp",
+      "label": 1
+    },
+    {
+      "index": 4170,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4171.bmp",
+      "label": 1
+    },
+    {
+      "index": 4172,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4173.bmp",
+      "label": 7
+    },
+    {
+      "index": 4189,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4190.bmp",
+      "label": 7
+    },
+    {
+      "index": 4190,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4191.bmp",
+      "label": 6
+    },
+    {
+      "index": 4214,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4215.bmp",
+      "label": 1
+    },
+    {
+      "index": 4220,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4221.bmp",
+      "label": 4
+    },
+    {
+      "index": 4224,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4225.bmp",
+      "label": 7
+    },
+    {
+      "index": 4227,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4228.bmp",
+      "label": 5
+    },
+    {
+      "index": 4230,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4231.bmp",
+      "label": 7
+    },
+    {
+      "index": 4240,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4241.bmp",
+      "label": 5
+    },
+    {
+      "index": 4257,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4258.bmp",
+      "label": 5
+    },
+    {
+      "index": 4258,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4259.bmp",
+      "label": 3
+    },
+    {
+      "index": 4294,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4295.bmp",
+      "label": 9
+    },
+    {
+      "index": 4302,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4303.bmp",
+      "label": 5
+    },
+    {
+      "index": 4310,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4311.bmp",
+      "label": 5
+    },
+    {
+      "index": 4320,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4321.bmp",
+      "label": 3
+    },
+    {
+      "index": 4322,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4323.bmp",
+      "label": 2
+    },
+    {
+      "index": 4332,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4333.bmp",
+      "label": 9
+    },
+    {
+      "index": 4333,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4334.bmp",
+      "label": 2
+    },
+    {
+      "index": 4339,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4340.bmp",
+      "label": 9
+    },
+    {
+      "index": 4361,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4362.bmp",
+      "label": 7
+    },
+    {
+      "index": 4362,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4363.bmp",
+      "label": 1
+    },
+    {
+      "index": 4364,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4365.bmp",
+      "label": 2
+    },
+    {
+      "index": 4365,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4366.bmp",
+      "label": 1
+    },
+    {
+      "index": 4372,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4373.bmp",
+      "label": 4
+    },
+    {
+      "index": 4373,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4374.bmp",
+      "label": 1
+    },
+    {
+      "index": 4379,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4380.bmp",
+      "label": 7
+    },
+    {
+      "index": 4387,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4388.bmp",
+      "label": 7
+    },
+    {
+      "index": 4390,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4391.bmp",
+      "label": 3
+    },
+    {
+      "index": 4419,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4420.bmp",
+      "label": 0
+    },
+    {
+      "index": 4427,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4428.bmp",
+      "label": 5
+    },
+    {
+      "index": 4441,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4442.bmp",
+      "label": 0
+    },
+    {
+      "index": 4445,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4446.bmp",
+      "label": 9
+    },
+    {
+      "index": 4446,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4447.bmp",
+      "label": 5
+    },
+    {
+      "index": 4457,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4458.bmp",
+      "label": 5
+    },
+    {
+      "index": 4481,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4482.bmp",
+      "label": 9
+    },
+    {
+      "index": 4504,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4505.bmp",
+      "label": 9
+    },
+    {
+      "index": 4507,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4508.bmp",
+      "label": 2
+    },
+    {
+      "index": 4511,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4512.bmp",
+      "label": 2
+    },
+    {
+      "index": 4515,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4516.bmp",
+      "label": 7
+    },
+    {
+      "index": 4520,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4521.bmp",
+      "label": 9
+    },
+    {
+      "index": 4524,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4525.bmp",
+      "label": 4
+    },
+    {
+      "index": 4525,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4526.bmp",
+      "label": 9
+    },
+    {
+      "index": 4528,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4529.bmp",
+      "label": 3
+    },
+    {
+      "index": 4548,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4549.bmp",
+      "label": 9
+    },
+    {
+      "index": 4550,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4551.bmp",
+      "label": 4
+    },
+    {
+      "index": 4561,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4562.bmp",
+      "label": 5
+    },
+    {
+      "index": 4582,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4583.bmp",
+      "label": 8
+    },
+    {
+      "index": 4605,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4606.bmp",
+      "label": 2
+    },
+    {
+      "index": 4607,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4608.bmp",
+      "label": 3
+    },
+    {
+      "index": 4622,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4623.bmp",
+      "label": 7
+    },
+    {
+      "index": 4627,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4628.bmp",
+      "label": 1
+    },
+    {
+      "index": 4630,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4631.bmp",
+      "label": 2
+    },
+    {
+      "index": 4668,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4669.bmp",
+      "label": 5
+    },
+    {
+      "index": 4684,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4685.bmp",
+      "label": 5
+    },
+    {
+      "index": 4693,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4694.bmp",
+      "label": 3
+    },
+    {
+      "index": 4700,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4701.bmp",
+      "label": 2
+    },
+    {
+      "index": 4721,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4722.bmp",
+      "label": 6
+    },
+    {
+      "index": 4737,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4738.bmp",
+      "label": 2
+    },
+    {
+      "index": 4766,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4767.bmp",
+      "label": 3
+    },
+    {
+      "index": 4767,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4768.bmp",
+      "label": 1
+    },
+    {
+      "index": 4772,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4773.bmp",
+      "label": 0
+    },
+    {
+      "index": 4774,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4775.bmp",
+      "label": 1
+    },
+    {
+      "index": 4776,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4777.bmp",
+      "label": 4
+    },
+    {
+      "index": 4803,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4804.bmp",
+      "label": 1
+    },
+    {
+      "index": 4809,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4810.bmp",
+      "label": 8
+    },
+    {
+      "index": 4812,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4813.bmp",
+      "label": 0
+    },
+    {
+      "index": 4824,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4825.bmp",
+      "label": 8
+    },
+    {
+      "index": 4834,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4835.bmp",
+      "label": 0
+    },
+    {
+      "index": 4841,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4842.bmp",
+      "label": 5
+    },
+    {
+      "index": 4849,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4850.bmp",
+      "label": 5
+    },
+    {
+      "index": 4855,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4856.bmp",
+      "label": 9
+    },
+    {
+      "index": 4864,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4865.bmp",
+      "label": 9
+    },
+    {
+      "index": 4873,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4874.bmp",
+      "label": 8
+    },
+    {
+      "index": 4886,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4887.bmp",
+      "label": 2
+    },
+    {
+      "index": 4889,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4890.bmp",
+      "label": 4
+    },
+    {
+      "index": 4896,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4897.bmp",
+      "label": 3
+    },
+    {
+      "index": 4912,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4913.bmp",
+      "label": 8
+    },
+    {
+      "index": 4913,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4914.bmp",
+      "label": 2
+    },
+    {
+      "index": 4918,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4919.bmp",
+      "label": 1
+    },
+    {
+      "index": 4919,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4920.bmp",
+      "label": 8
+    },
+    {
+      "index": 4933,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4934.bmp",
+      "label": 6
+    },
+    {
+      "index": 4935,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4936.bmp",
+      "label": 7
+    },
+    {
+      "index": 4936,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4937.bmp",
+      "label": 9
+    },
+    {
+      "index": 4987,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/4988.bmp",
+      "label": 5
+    },
+    {
+      "index": 4999,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5000.bmp",
+      "label": 9
+    },
+    {
+      "index": 5014,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5015.bmp",
+      "label": 7
+    },
+    {
+      "index": 5015,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5016.bmp",
+      "label": 7
+    },
+    {
+      "index": 5016,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5017.bmp",
+      "label": 4
+    },
+    {
+      "index": 5028,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5029.bmp",
+      "label": 9
+    },
+    {
+      "index": 5040,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5041.bmp",
+      "label": 2
+    },
+    {
+      "index": 5041,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5042.bmp",
+      "label": 1
+    },
+    {
+      "index": 5057,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5058.bmp",
+      "label": 8
+    },
+    {
+      "index": 5069,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5070.bmp",
+      "label": 1
+    },
+    {
+      "index": 5096,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5097.bmp",
+      "label": 4
+    },
+    {
+      "index": 5101,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5102.bmp",
+      "label": 5
+    },
+    {
+      "index": 5110,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5111.bmp",
+      "label": 7
+    },
+    {
+      "index": 5119,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5120.bmp",
+      "label": 7
+    },
+    {
+      "index": 5129,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5130.bmp",
+      "label": 2
+    },
+    {
+      "index": 5135,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5136.bmp",
+      "label": 3
+    },
+    {
+      "index": 5139,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5140.bmp",
+      "label": 5
+    },
+    {
+      "index": 5149,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5150.bmp",
+      "label": 0
+    },
+    {
+      "index": 5177,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5178.bmp",
+      "label": 1
+    },
+    {
+      "index": 5187,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5188.bmp",
+      "label": 7
+    },
+    {
+      "index": 5193,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5194.bmp",
+      "label": 8
+    },
+    {
+      "index": 5204,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5205.bmp",
+      "label": 7
+    },
+    {
+      "index": 5209,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5210.bmp",
+      "label": 4
+    },
+    {
+      "index": 5213,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5214.bmp",
+      "label": 1
+    },
+    {
+      "index": 5239,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5240.bmp",
+      "label": 8
+    },
+    {
+      "index": 5261,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5262.bmp",
+      "label": 1
+    },
+    {
+      "index": 5275,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5276.bmp",
+      "label": 1
+    },
+    {
+      "index": 5285,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5286.bmp",
+      "label": 2
+    },
+    {
+      "index": 5292,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5293.bmp",
+      "label": 3
+    },
+    {
+      "index": 5296,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5297.bmp",
+      "label": 0
+    },
+    {
+      "index": 5311,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5312.bmp",
+      "label": 2
+    },
+    {
+      "index": 5316,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5317.bmp",
+      "label": 1
+    },
+    {
+      "index": 5331,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5332.bmp",
+      "label": 3
+    },
+    {
+      "index": 5344,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5345.bmp",
+      "label": 8
+    },
+    {
+      "index": 5365,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5366.bmp",
+      "label": 4
+    },
+    {
+      "index": 5375,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5376.bmp",
+      "label": 3
+    },
+    {
+      "index": 5380,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5381.bmp",
+      "label": 9
+    },
+    {
+      "index": 5394,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5395.bmp",
+      "label": 6
+    },
+    {
+      "index": 5405,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5406.bmp",
+      "label": 0
+    },
+    {
+      "index": 5408,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5409.bmp",
+      "label": 2
+    },
+    {
+      "index": 5410,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5411.bmp",
+      "label": 9
+    },
+    {
+      "index": 5412,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5413.bmp",
+      "label": 2
+    },
+    {
+      "index": 5424,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5425.bmp",
+      "label": 3
+    },
+    {
+      "index": 5434,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5435.bmp",
+      "label": 5
+    },
+    {
+      "index": 5439,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5440.bmp",
+      "label": 6
+    },
+    {
+      "index": 5442,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5443.bmp",
+      "label": 7
+    },
+    {
+      "index": 5445,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5446.bmp",
+      "label": 5
+    },
+    {
+      "index": 5454,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5455.bmp",
+      "label": 9
+    },
+    {
+      "index": 5457,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5458.bmp",
+      "label": 9
+    },
+    {
+      "index": 5468,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5469.bmp",
+      "label": 7
+    },
+    {
+      "index": 5484,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5485.bmp",
+      "label": 6
+    },
+    {
+      "index": 5511,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5512.bmp",
+      "label": 3
+    },
+    {
+      "index": 5514,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5515.bmp",
+      "label": 2
+    },
+    {
+      "index": 5526,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5527.bmp",
+      "label": 5
+    },
+    {
+      "index": 5551,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5552.bmp",
+      "label": 4
+    },
+    {
+      "index": 5566,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5567.bmp",
+      "label": 7
+    },
+    {
+      "index": 5579,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5580.bmp",
+      "label": 3
+    },
+    {
+      "index": 5582,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5583.bmp",
+      "label": 5
+    },
+    {
+      "index": 5588,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5589.bmp",
+      "label": 6
+    },
+    {
+      "index": 5590,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5591.bmp",
+      "label": 3
+    },
+    {
+      "index": 5600,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5601.bmp",
+      "label": 5
+    },
+    {
+      "index": 5650,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5651.bmp",
+      "label": 6
+    },
+    {
+      "index": 5654,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5655.bmp",
+      "label": 7
+    },
+    {
+      "index": 5655,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5656.bmp",
+      "label": 5
+    },
+    {
+      "index": 5656,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5657.bmp",
+      "label": 1
+    },
+    {
+      "index": 5658,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5659.bmp",
+      "label": 9
+    },
+    {
+      "index": 5662,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5663.bmp",
+      "label": 5
+    },
+    {
+      "index": 5667,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5668.bmp",
+      "label": 6
+    },
+    {
+      "index": 5670,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5671.bmp",
+      "label": 5
+    },
+    {
+      "index": 5689,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5690.bmp",
+      "label": 8
+    },
+    {
+      "index": 5697,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5698.bmp",
+      "label": 2
+    },
+    {
+      "index": 5706,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5707.bmp",
+      "label": 7
+    },
+    {
+      "index": 5707,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5708.bmp",
+      "label": 5
+    },
+    {
+      "index": 5731,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5732.bmp",
+      "label": 4
+    },
+    {
+      "index": 5735,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5736.bmp",
+      "label": 6
+    },
+    {
+      "index": 5742,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5743.bmp",
+      "label": 6
+    },
+    {
+      "index": 5750,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5751.bmp",
+      "label": 4
+    },
+    {
+      "index": 5781,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5782.bmp",
+      "label": 1
+    },
+    {
+      "index": 5789,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5790.bmp",
+      "label": 4
+    },
+    {
+      "index": 5790,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5791.bmp",
+      "label": 6
+    },
+    {
+      "index": 5813,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5814.bmp",
+      "label": 2
+    },
+    {
+      "index": 5817,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5818.bmp",
+      "label": 2
+    },
+    {
+      "index": 5828,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5829.bmp",
+      "label": 3
+    },
+    {
+      "index": 5835,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5836.bmp",
+      "label": 1
+    },
+    {
+      "index": 5841,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5842.bmp",
+      "label": 2
+    },
+    {
+      "index": 5850,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5851.bmp",
+      "label": 8
+    },
+    {
+      "index": 5852,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5853.bmp",
+      "label": 3
+    },
+    {
+      "index": 5862,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5863.bmp",
+      "label": 8
+    },
+    {
+      "index": 5867,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5868.bmp",
+      "label": 1
+    },
+    {
+      "index": 5919,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5920.bmp",
+      "label": 1
+    },
+    {
+      "index": 5927,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5928.bmp",
+      "label": 8
+    },
+    {
+      "index": 5972,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5973.bmp",
+      "label": 9
+    },
+    {
+      "index": 5980,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5981.bmp",
+      "label": 2
+    },
+    {
+      "index": 5983,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5984.bmp",
+      "label": 2
+    },
+    {
+      "index": 5995,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/5996.bmp",
+      "label": 3
+    },
+    {
+      "index": 6004,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6005.bmp",
+      "label": 2
+    },
+    {
+      "index": 6006,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6007.bmp",
+      "label": 5
+    },
+    {
+      "index": 6008,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6009.bmp",
+      "label": 8
+    },
+    {
+      "index": 6009,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6010.bmp",
+      "label": 5
+    },
+    {
+      "index": 6011,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6012.bmp",
+      "label": 7
+    },
+    {
+      "index": 6014,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6015.bmp",
+      "label": 0
+    },
+    {
+      "index": 6017,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6018.bmp",
+      "label": 3
+    },
+    {
+      "index": 6020,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6021.bmp",
+      "label": 2
+    },
+    {
+      "index": 6040,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6041.bmp",
+      "label": 4
+    },
+    {
+      "index": 6050,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6051.bmp",
+      "label": 0
+    },
+    {
+      "index": 6056,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6057.bmp",
+      "label": 2
+    },
+    {
+      "index": 6066,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6067.bmp",
+      "label": 7
+    },
+    {
+      "index": 6070,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6071.bmp",
+      "label": 5
+    },
+    {
+      "index": 6071,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6072.bmp",
+      "label": 8
+    },
+    {
+      "index": 6100,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6101.bmp",
+      "label": 5
+    },
+    {
+      "index": 6102,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6103.bmp",
+      "label": 4
+    },
+    {
+      "index": 6114,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6115.bmp",
+      "label": 1
+    },
+    {
+      "index": 6124,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6125.bmp",
+      "label": 2
+    },
+    {
+      "index": 6127,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6128.bmp",
+      "label": 7
+    },
+    {
+      "index": 6128,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6129.bmp",
+      "label": 9
+    },
+    {
+      "index": 6131,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6132.bmp",
+      "label": 5
+    },
+    {
+      "index": 6144,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6145.bmp",
+      "label": 1
+    },
+    {
+      "index": 6145,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6146.bmp",
+      "label": 8
+    },
+    {
+      "index": 6149,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6150.bmp",
+      "label": 3
+    },
+    {
+      "index": 6155,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6156.bmp",
+      "label": 6
+    },
+    {
+      "index": 6170,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6171.bmp",
+      "label": 1
+    },
+    {
+      "index": 6176,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6177.bmp",
+      "label": 7
+    },
+    {
+      "index": 6177,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6178.bmp",
+      "label": 3
+    },
+    {
+      "index": 6184,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6185.bmp",
+      "label": 1
+    },
+    {
+      "index": 6191,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6192.bmp",
+      "label": 1
+    },
+    {
+      "index": 6203,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6204.bmp",
+      "label": 2
+    },
+    {
+      "index": 6213,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6214.bmp",
+      "label": 8
+    },
+    {
+      "index": 6215,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6216.bmp",
+      "label": 2
+    },
+    {
+      "index": 6241,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6242.bmp",
+      "label": 5
+    },
+    {
+      "index": 6245,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6246.bmp",
+      "label": 5
+    },
+    {
+      "index": 6249,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6250.bmp",
+      "label": 4
+    },
+    {
+      "index": 6264,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6265.bmp",
+      "label": 8
+    },
+    {
+      "index": 6265,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6266.bmp",
+      "label": 6
+    },
+    {
+      "index": 6272,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6273.bmp",
+      "label": 7
+    },
+    {
+      "index": 6304,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6305.bmp",
+      "label": 6
+    },
+    {
+      "index": 6306,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6307.bmp",
+      "label": 1
+    },
+    {
+      "index": 6308,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6309.bmp",
+      "label": 5
+    },
+    {
+      "index": 6311,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6312.bmp",
+      "label": 8
+    },
+    {
+      "index": 6329,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6330.bmp",
+      "label": 5
+    },
+    {
+      "index": 6334,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6335.bmp",
+      "label": 7
+    },
+    {
+      "index": 6337,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6338.bmp",
+      "label": 4
+    },
+    {
+      "index": 6346,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6347.bmp",
+      "label": 1
+    },
+    {
+      "index": 6348,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6349.bmp",
+      "label": 7
+    },
+    {
+      "index": 6354,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6355.bmp",
+      "label": 6
+    },
+    {
+      "index": 6358,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6359.bmp",
+      "label": 5
+    },
+    {
+      "index": 6360,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6361.bmp",
+      "label": 7
+    },
+    {
+      "index": 6382,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6383.bmp",
+      "label": 9
+    },
+    {
+      "index": 6388,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6389.bmp",
+      "label": 2
+    },
+    {
+      "index": 6392,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6393.bmp",
+      "label": 0
+    },
+    {
+      "index": 6395,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6396.bmp",
+      "label": 9
+    },
+    {
+      "index": 6403,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6404.bmp",
+      "label": 5
+    },
+    {
+      "index": 6404,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6405.bmp",
+      "label": 6
+    },
+    {
+      "index": 6414,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6415.bmp",
+      "label": 5
+    },
+    {
+      "index": 6433,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6434.bmp",
+      "label": 7
+    },
+    {
+      "index": 6447,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6448.bmp",
+      "label": 7
+    },
+    {
+      "index": 6456,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6457.bmp",
+      "label": 2
+    },
+    {
+      "index": 6466,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6467.bmp",
+      "label": 9
+    },
+    {
+      "index": 6470,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6471.bmp",
+      "label": 4
+    },
+    {
+      "index": 6476,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6477.bmp",
+      "label": 0
+    },
+    {
+      "index": 6480,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6481.bmp",
+      "label": 3
+    },
+    {
+      "index": 6490,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6491.bmp",
+      "label": 9
+    },
+    {
+      "index": 6491,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6492.bmp",
+      "label": 1
+    },
+    {
+      "index": 6494,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6495.bmp",
+      "label": 7
+    },
+    {
+      "index": 6507,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6508.bmp",
+      "label": 8
+    },
+    {
+      "index": 6508,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6509.bmp",
+      "label": 2
+    },
+    {
+      "index": 6512,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6513.bmp",
+      "label": 1
+    },
+    {
+      "index": 6517,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6518.bmp",
+      "label": 4
+    },
+    {
+      "index": 6531,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6532.bmp",
+      "label": 4
+    },
+    {
+      "index": 6533,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6534.bmp",
+      "label": 2
+    },
+    {
+      "index": 6537,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6538.bmp",
+      "label": 7
+    },
+    {
+      "index": 6553,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6554.bmp",
+      "label": 6
+    },
+    {
+      "index": 6563,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6564.bmp",
+      "label": 1
+    },
+    {
+      "index": 6575,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6576.bmp",
+      "label": 1
+    },
+    {
+      "index": 6578,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6579.bmp",
+      "label": 6
+    },
+    {
+      "index": 6579,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6580.bmp",
+      "label": 2
+    },
+    {
+      "index": 6583,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6584.bmp",
+      "label": 3
+    },
+    {
+      "index": 6584,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6585.bmp",
+      "label": 1
+    },
+    {
+      "index": 6589,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6590.bmp",
+      "label": 1
+    },
+    {
+      "index": 6598,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6599.bmp",
+      "label": 4
+    },
+    {
+      "index": 6625,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6626.bmp",
+      "label": 2
+    },
+    {
+      "index": 6635,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6636.bmp",
+      "label": 6
+    },
+    {
+      "index": 6638,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6639.bmp",
+      "label": 7
+    },
+    {
+      "index": 6645,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6646.bmp",
+      "label": 5
+    },
+    {
+      "index": 6647,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6648.bmp",
+      "label": 9
+    },
+    {
+      "index": 6649,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6650.bmp",
+      "label": 9
+    },
+    {
+      "index": 6674,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6675.bmp",
+      "label": 8
+    },
+    {
+      "index": 6684,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6685.bmp",
+      "label": 9
+    },
+    {
+      "index": 6701,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6702.bmp",
+      "label": 3
+    },
+    {
+      "index": 6722,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6723.bmp",
+      "label": 3
+    },
+    {
+      "index": 6726,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6727.bmp",
+      "label": 0
+    },
+    {
+      "index": 6727,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6728.bmp",
+      "label": 8
+    },
+    {
+      "index": 6757,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6758.bmp",
+      "label": 5
+    },
+    {
+      "index": 6758,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6759.bmp",
+      "label": 7
+    },
+    {
+      "index": 6765,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6766.bmp",
+      "label": 7
+    },
+    {
+      "index": 6779,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6780.bmp",
+      "label": 9
+    },
+    {
+      "index": 6785,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6786.bmp",
+      "label": 5
+    },
+    {
+      "index": 6791,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6792.bmp",
+      "label": 0
+    },
+    {
+      "index": 6808,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6809.bmp",
+      "label": 4
+    },
+    {
+      "index": 6809,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6810.bmp",
+      "label": 3
+    },
+    {
+      "index": 6824,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6825.bmp",
+      "label": 7
+    },
+    {
+      "index": 6845,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6846.bmp",
+      "label": 4
+    },
+    {
+      "index": 6854,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6855.bmp",
+      "label": 1
+    },
+    {
+      "index": 6867,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6868.bmp",
+      "label": 9
+    },
+    {
+      "index": 6877,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6878.bmp",
+      "label": 5
+    },
+    {
+      "index": 6884,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6885.bmp",
+      "label": 2
+    },
+    {
+      "index": 6901,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6902.bmp",
+      "label": 1
+    },
+    {
+      "index": 6905,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6906.bmp",
+      "label": 9
+    },
+    {
+      "index": 6907,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6908.bmp",
+      "label": 8
+    },
+    {
+      "index": 6924,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6925.bmp",
+      "label": 4
+    },
+    {
+      "index": 6973,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6974.bmp",
+      "label": 5
+    },
+    {
+      "index": 6974,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6975.bmp",
+      "label": 4
+    },
+    {
+      "index": 6981,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/6982.bmp",
+      "label": 5
+    },
+    {
+      "index": 6999,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7000.bmp",
+      "label": 2
+    },
+    {
+      "index": 7007,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7008.bmp",
+      "label": 4
+    },
+    {
+      "index": 7012,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7013.bmp",
+      "label": 5
+    },
+    {
+      "index": 7019,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7020.bmp",
+      "label": 5
+    },
+    {
+      "index": 7033,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7034.bmp",
+      "label": 1
+    },
+    {
+      "index": 7067,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7068.bmp",
+      "label": 8
+    },
+    {
+      "index": 7075,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7076.bmp",
+      "label": 7
+    },
+    {
+      "index": 7078,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7079.bmp",
+      "label": 5
+    },
+    {
+      "index": 7082,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7083.bmp",
+      "label": 5
+    },
+    {
+      "index": 7092,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7093.bmp",
+      "label": 0
+    },
+    {
+      "index": 7103,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7104.bmp",
+      "label": 8
+    },
+    {
+      "index": 7116,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7117.bmp",
+      "label": 1
+    },
+    {
+      "index": 7117,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7118.bmp",
+      "label": 7
+    },
+    {
+      "index": 7124,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7125.bmp",
+      "label": 7
+    },
+    {
+      "index": 7128,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7129.bmp",
+      "label": 4
+    },
+    {
+      "index": 7142,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7143.bmp",
+      "label": 3
+    },
+    {
+      "index": 7144,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7145.bmp",
+      "label": 9
+    },
+    {
+      "index": 7151,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7152.bmp",
+      "label": 3
+    },
+    {
+      "index": 7164,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7165.bmp",
+      "label": 7
+    },
+    {
+      "index": 7171,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7172.bmp",
+      "label": 9
+    },
+    {
+      "index": 7187,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7188.bmp",
+      "label": 6
+    },
+    {
+      "index": 7197,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7198.bmp",
+      "label": 2
+    },
+    {
+      "index": 7200,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7201.bmp",
+      "label": 9
+    },
+    {
+      "index": 7211,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7212.bmp",
+      "label": 6
+    },
+    {
+      "index": 7220,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7221.bmp",
+      "label": 4
+    },
+    {
+      "index": 7244,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7245.bmp",
+      "label": 1
+    },
+    {
+      "index": 7259,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7260.bmp",
+      "label": 2
+    },
+    {
+      "index": 7260,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7261.bmp",
+      "label": 1
+    },
+    {
+      "index": 7268,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7269.bmp",
+      "label": 2
+    },
+    {
+      "index": 7271,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7272.bmp",
+      "label": 2
+    },
+    {
+      "index": 7283,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7284.bmp",
+      "label": 0
+    },
+    {
+      "index": 7285,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7286.bmp",
+      "label": 6
+    },
+    {
+      "index": 7291,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7292.bmp",
+      "label": 9
+    },
+    {
+      "index": 7298,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7299.bmp",
+      "label": 9
+    },
+    {
+      "index": 7300,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7301.bmp",
+      "label": 8
+    },
+    {
+      "index": 7303,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7304.bmp",
+      "label": 4
+    },
+    {
+      "index": 7304,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7305.bmp",
+      "label": 7
+    },
+    {
+      "index": 7307,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7308.bmp",
+      "label": 2
+    },
+    {
+      "index": 7339,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7340.bmp",
+      "label": 9
+    },
+    {
+      "index": 7347,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7348.bmp",
+      "label": 3
+    },
+    {
+      "index": 7362,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7363.bmp",
+      "label": 2
+    },
+    {
+      "index": 7363,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7364.bmp",
+      "label": 4
+    },
+    {
+      "index": 7371,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7372.bmp",
+      "label": 0
+    },
+    {
+      "index": 7381,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7382.bmp",
+      "label": 1
+    },
+    {
+      "index": 7396,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7397.bmp",
+      "label": 3
+    },
+    {
+      "index": 7417,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7418.bmp",
+      "label": 3
+    },
+    {
+      "index": 7421,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7422.bmp",
+      "label": 1
+    },
+    {
+      "index": 7446,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7447.bmp",
+      "label": 4
+    },
+    {
+      "index": 7447,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7448.bmp",
+      "label": 3
+    },
+    {
+      "index": 7452,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7453.bmp",
+      "label": 8
+    },
+    {
+      "index": 7460,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7461.bmp",
+      "label": 8
+    },
+    {
+      "index": 7461,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7462.bmp",
+      "label": 5
+    },
+    {
+      "index": 7478,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7479.bmp",
+      "label": 5
+    },
+    {
+      "index": 7492,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7493.bmp",
+      "label": 1
+    },
+    {
+      "index": 7505,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7506.bmp",
+      "label": 2
+    },
+    {
+      "index": 7515,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7516.bmp",
+      "label": 7
+    },
+    {
+      "index": 7519,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7520.bmp",
+      "label": 9
+    },
+    {
+      "index": 7524,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7525.bmp",
+      "label": 3
+    },
+    {
+      "index": 7526,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7527.bmp",
+      "label": 6
+    },
+    {
+      "index": 7529,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7530.bmp",
+      "label": 1
+    },
+    {
+      "index": 7530,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7531.bmp",
+      "label": 8
+    },
+    {
+      "index": 7543,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7544.bmp",
+      "label": 9
+    },
+    {
+      "index": 7562,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7563.bmp",
+      "label": 1
+    },
+    {
+      "index": 7582,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7583.bmp",
+      "label": 2
+    },
+    {
+      "index": 7594,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7595.bmp",
+      "label": 9
+    },
+    {
+      "index": 7600,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7601.bmp",
+      "label": 5
+    },
+    {
+      "index": 7607,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7608.bmp",
+      "label": 4
+    },
+    {
+      "index": 7611,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7612.bmp",
+      "label": 2
+    },
+    {
+      "index": 7612,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7613.bmp",
+      "label": 9
+    },
+    {
+      "index": 7620,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7621.bmp",
+      "label": 0
+    },
+    {
+      "index": 7627,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7628.bmp",
+      "label": 7
+    },
+    {
+      "index": 7628,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7629.bmp",
+      "label": 6
+    },
+    {
+      "index": 7632,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7633.bmp",
+      "label": 5
+    },
+    {
+      "index": 7634,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7635.bmp",
+      "label": 7
+    },
+    {
+      "index": 7636,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7637.bmp",
+      "label": 4
+    },
+    {
+      "index": 7663,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7664.bmp",
+      "label": 1
+    },
+    {
+      "index": 7675,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7676.bmp",
+      "label": 6
+    },
+    {
+      "index": 7688,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7689.bmp",
+      "label": 5
+    },
+    {
+      "index": 7690,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7691.bmp",
+      "label": 5
+    },
+    {
+      "index": 7697,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7698.bmp",
+      "label": 9
+    },
+    {
+      "index": 7707,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7708.bmp",
+      "label": 9
+    },
+    {
+      "index": 7709,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7710.bmp",
+      "label": 3
+    },
+    {
+      "index": 7757,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7758.bmp",
+      "label": 8
+    },
+    {
+      "index": 7768,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7769.bmp",
+      "label": 3
+    },
+    {
+      "index": 7769,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7770.bmp",
+      "label": 5
+    },
+    {
+      "index": 7785,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7786.bmp",
+      "label": 5
+    },
+    {
+      "index": 7789,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7790.bmp",
+      "label": 2
+    },
+    {
+      "index": 7790,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7791.bmp",
+      "label": 8
+    },
+    {
+      "index": 7791,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7792.bmp",
+      "label": 7
+    },
+    {
+      "index": 7807,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7808.bmp",
+      "label": 9
+    },
+    {
+      "index": 7830,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7831.bmp",
+      "label": 2
+    },
+    {
+      "index": 7838,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7839.bmp",
+      "label": 3
+    },
+    {
+      "index": 7840,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7841.bmp",
+      "label": 3
+    },
+    {
+      "index": 7842,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7843.bmp",
+      "label": 6
+    },
+    {
+      "index": 7850,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7851.bmp",
+      "label": 8
+    },
+    {
+      "index": 7866,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7867.bmp",
+      "label": 1
+    },
+    {
+      "index": 7871,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7872.bmp",
+      "label": 4
+    },
+    {
+      "index": 7889,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7890.bmp",
+      "label": 7
+    },
+    {
+      "index": 7905,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7906.bmp",
+      "label": 8
+    },
+    {
+      "index": 7922,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7923.bmp",
+      "label": 0
+    },
+    {
+      "index": 7928,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7929.bmp",
+      "label": 6
+    },
+    {
+      "index": 7931,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7932.bmp",
+      "label": 5
+    },
+    {
+      "index": 7932,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7933.bmp",
+      "label": 4
+    },
+    {
+      "index": 7933,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7934.bmp",
+      "label": 2
+    },
+    {
+      "index": 7937,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7938.bmp",
+      "label": 8
+    },
+    {
+      "index": 7938,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7939.bmp",
+      "label": 5
+    },
+    {
+      "index": 7942,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7943.bmp",
+      "label": 4
+    },
+    {
+      "index": 7961,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7962.bmp",
+      "label": 9
+    },
+    {
+      "index": 7965,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7966.bmp",
+      "label": 9
+    },
+    {
+      "index": 7966,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7967.bmp",
+      "label": 7
+    },
+    {
+      "index": 7989,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7990.bmp",
+      "label": 4
+    },
+    {
+      "index": 7991,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7992.bmp",
+      "label": 5
+    },
+    {
+      "index": 7994,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7995.bmp",
+      "label": 9
+    },
+    {
+      "index": 7997,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/7998.bmp",
+      "label": 5
+    },
+    {
+      "index": 8015,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8016.bmp",
+      "label": 9
+    },
+    {
+      "index": 8017,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8018.bmp",
+      "label": 5
+    },
+    {
+      "index": 8023,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8024.bmp",
+      "label": 7
+    },
+    {
+      "index": 8040,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8041.bmp",
+      "label": 5
+    },
+    {
+      "index": 8051,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8052.bmp",
+      "label": 9
+    },
+    {
+      "index": 8054,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8055.bmp",
+      "label": 5
+    },
+    {
+      "index": 8062,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8063.bmp",
+      "label": 8
+    },
+    {
+      "index": 8072,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8073.bmp",
+      "label": 5
+    },
+    {
+      "index": 8088,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8089.bmp",
+      "label": 5
+    },
+    {
+      "index": 8100,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8101.bmp",
+      "label": 7
+    },
+    {
+      "index": 8109,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8110.bmp",
+      "label": 2
+    },
+    {
+      "index": 8112,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8113.bmp",
+      "label": 7
+    },
+    {
+      "index": 8115,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8116.bmp",
+      "label": 9
+    },
+    {
+      "index": 8126,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8127.bmp",
+      "label": 1
+    },
+    {
+      "index": 8146,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8147.bmp",
+      "label": 8
+    },
+    {
+      "index": 8156,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8157.bmp",
+      "label": 3
+    },
+    {
+      "index": 8157,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8158.bmp",
+      "label": 4
+    },
+    {
+      "index": 8160,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8161.bmp",
+      "label": 9
+    },
+    {
+      "index": 8189,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8190.bmp",
+      "label": 3
+    },
+    {
+      "index": 8190,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8191.bmp",
+      "label": 2
+    },
+    {
+      "index": 8200,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8201.bmp",
+      "label": 6
+    },
+    {
+      "index": 8202,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8203.bmp",
+      "label": 9
+    },
+    {
+      "index": 8209,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8210.bmp",
+      "label": 6
+    },
+    {
+      "index": 8215,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8216.bmp",
+      "label": 6
+    },
+    {
+      "index": 8243,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8244.bmp",
+      "label": 6
+    },
+    {
+      "index": 8254,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8255.bmp",
+      "label": 2
+    },
+    {
+      "index": 8257,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8258.bmp",
+      "label": 8
+    },
+    {
+      "index": 8260,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8261.bmp",
+      "label": 9
+    },
+    {
+      "index": 8265,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8266.bmp",
+      "label": 6
+    },
+    {
+      "index": 8279,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8280.bmp",
+      "label": 9
+    },
+    {
+      "index": 8287,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8288.bmp",
+      "label": 6
+    },
+    {
+      "index": 8290,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8291.bmp",
+      "label": 9
+    },
+    {
+      "index": 8293,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8294.bmp",
+      "label": 6
+    },
+    {
+      "index": 8299,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8300.bmp",
+      "label": 5
+    },
+    {
+      "index": 8307,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8308.bmp",
+      "label": 3
+    },
+    {
+      "index": 8312,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8313.bmp",
+      "label": 5
+    },
+    {
+      "index": 8314,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8315.bmp",
+      "label": 7
+    },
+    {
+      "index": 8322,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8323.bmp",
+      "label": 7
+    },
+    {
+      "index": 8326,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8327.bmp",
+      "label": 7
+    },
+    {
+      "index": 8337,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8338.bmp",
+      "label": 4
+    },
+    {
+      "index": 8342,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8343.bmp",
+      "label": 4
+    },
+    {
+      "index": 8343,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8344.bmp",
+      "label": 0
+    },
+    {
+      "index": 8364,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8365.bmp",
+      "label": 7
+    },
+    {
+      "index": 8369,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8370.bmp",
+      "label": 2
+    },
+    {
+      "index": 8383,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8384.bmp",
+      "label": 9
+    },
+    {
+      "index": 8388,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8389.bmp",
+      "label": 4
+    },
+    {
+      "index": 8396,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8397.bmp",
+      "label": 9
+    },
+    {
+      "index": 8414,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8415.bmp",
+      "label": 9
+    },
+    {
+      "index": 8441,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8442.bmp",
+      "label": 3
+    },
+    {
+      "index": 8449,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8450.bmp",
+      "label": 3
+    },
+    {
+      "index": 8482,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8483.bmp",
+      "label": 1
+    },
+    {
+      "index": 8510,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8511.bmp",
+      "label": 1
+    },
+    {
+      "index": 8513,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8514.bmp",
+      "label": 7
+    },
+    {
+      "index": 8529,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8530.bmp",
+      "label": 0
+    },
+    {
+      "index": 8538,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8539.bmp",
+      "label": 9
+    },
+    {
+      "index": 8555,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8556.bmp",
+      "label": 5
+    },
+    {
+      "index": 8560,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8561.bmp",
+      "label": 9
+    },
+    {
+      "index": 8563,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8564.bmp",
+      "label": 4
+    },
+    {
+      "index": 8577,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8578.bmp",
+      "label": 4
+    },
+    {
+      "index": 8582,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8583.bmp",
+      "label": 4
+    },
+    {
+      "index": 8583,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8584.bmp",
+      "label": 6
+    },
+    {
+      "index": 8584,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8585.bmp",
+      "label": 8
+    },
+    {
+      "index": 8606,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8607.bmp",
+      "label": 3
+    },
+    {
+      "index": 8661,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8662.bmp",
+      "label": 4
+    },
+    {
+      "index": 8672,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8673.bmp",
+      "label": 1
+    },
+    {
+      "index": 8686,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8687.bmp",
+      "label": 1
+    },
+    {
+      "index": 8689,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8690.bmp",
+      "label": 1
+    },
+    {
+      "index": 8693,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8694.bmp",
+      "label": 3
+    },
+    {
+      "index": 8694,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8695.bmp",
+      "label": 5
+    },
+    {
+      "index": 8702,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8703.bmp",
+      "label": 1
+    },
+    {
+      "index": 8714,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8715.bmp",
+      "label": 3
+    },
+    {
+      "index": 8731,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8732.bmp",
+      "label": 5
+    },
+    {
+      "index": 8740,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8741.bmp",
+      "label": 9
+    },
+    {
+      "index": 8769,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8770.bmp",
+      "label": 1
+    },
+    {
+      "index": 8784,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8785.bmp",
+      "label": 5
+    },
+    {
+      "index": 8793,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8794.bmp",
+      "label": 4
+    },
+    {
+      "index": 8806,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8807.bmp",
+      "label": 7
+    },
+    {
+      "index": 8808,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8809.bmp",
+      "label": 5
+    },
+    {
+      "index": 8821,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8822.bmp",
+      "label": 7
+    },
+    {
+      "index": 8828,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8829.bmp",
+      "label": 7
+    },
+    {
+      "index": 8860,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8861.bmp",
+      "label": 2
+    },
+    {
+      "index": 8871,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8872.bmp",
+      "label": 9
+    },
+    {
+      "index": 8884,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8885.bmp",
+      "label": 5
+    },
+    {
+      "index": 8889,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8890.bmp",
+      "label": 3
+    },
+    {
+      "index": 8890,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8891.bmp",
+      "label": 1
+    },
+    {
+      "index": 8895,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8896.bmp",
+      "label": 0
+    },
+    {
+      "index": 8896,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8897.bmp",
+      "label": 2
+    },
+    {
+      "index": 8906,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8907.bmp",
+      "label": 9
+    },
+    {
+      "index": 8915,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8916.bmp",
+      "label": 4
+    },
+    {
+      "index": 8927,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8928.bmp",
+      "label": 3
+    },
+    {
+      "index": 8938,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8939.bmp",
+      "label": 6
+    },
+    {
+      "index": 8946,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8947.bmp",
+      "label": 6
+    },
+    {
+      "index": 8982,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8983.bmp",
+      "label": 3
+    },
+    {
+      "index": 8986,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/8987.bmp",
+      "label": 0
+    },
+    {
+      "index": 9005,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9006.bmp",
+      "label": 2
+    },
+    {
+      "index": 9010,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9011.bmp",
+      "label": 9
+    },
+    {
+      "index": 9013,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9014.bmp",
+      "label": 3
+    },
+    {
+      "index": 9018,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9019.bmp",
+      "label": 7
+    },
+    {
+      "index": 9022,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9023.bmp",
+      "label": 5
+    },
+    {
+      "index": 9029,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9030.bmp",
+      "label": 3
+    },
+    {
+      "index": 9035,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9036.bmp",
+      "label": 5
+    },
+    {
+      "index": 9051,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9052.bmp",
+      "label": 2
+    },
+    {
+      "index": 9055,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9056.bmp",
+      "label": 1
+    },
+    {
+      "index": 9060,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9061.bmp",
+      "label": 2
+    },
+    {
+      "index": 9064,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9065.bmp",
+      "label": 5
+    },
+    {
+      "index": 9075,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9076.bmp",
+      "label": 3
+    },
+    {
+      "index": 9078,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9079.bmp",
+      "label": 4
+    },
+    {
+      "index": 9090,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9091.bmp",
+      "label": 3
+    },
+    {
+      "index": 9094,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9095.bmp",
+      "label": 2
+    },
+    {
+      "index": 9096,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9097.bmp",
+      "label": 0
+    },
+    {
+      "index": 9098,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9099.bmp",
+      "label": 7
+    },
+    {
+      "index": 9103,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9104.bmp",
+      "label": 9
+    },
+    {
+      "index": 9106,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9107.bmp",
+      "label": 3
+    },
+    {
+      "index": 9107,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9108.bmp",
+      "label": 6
+    },
+    {
+      "index": 9123,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9124.bmp",
+      "label": 5
+    },
+    {
+      "index": 9139,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9140.bmp",
+      "label": 5
+    },
+    {
+      "index": 9143,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9144.bmp",
+      "label": 5
+    },
+    {
+      "index": 9144,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9145.bmp",
+      "label": 2
+    },
+    {
+      "index": 9160,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9161.bmp",
+      "label": 3
+    },
+    {
+      "index": 9162,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9163.bmp",
+      "label": 7
+    },
+    {
+      "index": 9175,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9176.bmp",
+      "label": 6
+    },
+    {
+      "index": 9181,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9182.bmp",
+      "label": 2
+    },
+    {
+      "index": 9193,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9194.bmp",
+      "label": 3
+    },
+    {
+      "index": 9199,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9200.bmp",
+      "label": 7
+    },
+    {
+      "index": 9202,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9203.bmp",
+      "label": 5
+    },
+    {
+      "index": 9219,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9220.bmp",
+      "label": 6
+    },
+    {
+      "index": 9221,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9222.bmp",
+      "label": 5
+    },
+    {
+      "index": 9248,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9249.bmp",
+      "label": 9
+    },
+    {
+      "index": 9251,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9252.bmp",
+      "label": 6
+    },
+    {
+      "index": 9257,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9258.bmp",
+      "label": 7
+    },
+    {
+      "index": 9263,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9264.bmp",
+      "label": 6
+    },
+    {
+      "index": 9267,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9268.bmp",
+      "label": 6
+    },
+    {
+      "index": 9271,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9272.bmp",
+      "label": 5
+    },
+    {
+      "index": 9273,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9274.bmp",
+      "label": 3
+    },
+    {
+      "index": 9279,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9280.bmp",
+      "label": 9
+    },
+    {
+      "index": 9286,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9287.bmp",
+      "label": 0
+    },
+    {
+      "index": 9294,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9295.bmp",
+      "label": 5
+    },
+    {
+      "index": 9302,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9303.bmp",
+      "label": 4
+    },
+    {
+      "index": 9305,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9306.bmp",
+      "label": 6
+    },
+    {
+      "index": 9310,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9311.bmp",
+      "label": 2
+    },
+    {
+      "index": 9318,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9319.bmp",
+      "label": 7
+    },
+    {
+      "index": 9321,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9322.bmp",
+      "label": 1
+    },
+    {
+      "index": 9328,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9329.bmp",
+      "label": 9
+    },
+    {
+      "index": 9337,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9338.bmp",
+      "label": 6
+    },
+    {
+      "index": 9343,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9344.bmp",
+      "label": 7
+    },
+    {
+      "index": 9344,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9345.bmp",
+      "label": 1
+    },
+    {
+      "index": 9347,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9348.bmp",
+      "label": 7
+    },
+    {
+      "index": 9365,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9366.bmp",
+      "label": 7
+    },
+    {
+      "index": 9366,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9367.bmp",
+      "label": 1
+    },
+    {
+      "index": 9374,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9375.bmp",
+      "label": 9
+    },
+    {
+      "index": 9384,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9385.bmp",
+      "label": 4
+    },
+    {
+      "index": 9385,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9386.bmp",
+      "label": 4
+    },
+    {
+      "index": 9408,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9409.bmp",
+      "label": 0
+    },
+    {
+      "index": 9415,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9416.bmp",
+      "label": 5
+    },
+    {
+      "index": 9446,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9447.bmp",
+      "label": 7
+    },
+    {
+      "index": 9449,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9450.bmp",
+      "label": 2
+    },
+    {
+      "index": 9453,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9454.bmp",
+      "label": 3
+    },
+    {
+      "index": 9454,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9455.bmp",
+      "label": 5
+    },
+    {
+      "index": 9461,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9462.bmp",
+      "label": 2
+    },
+    {
+      "index": 9465,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9466.bmp",
+      "label": 3
+    },
+    {
+      "index": 9478,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9479.bmp",
+      "label": 5
+    },
+    {
+      "index": 9479,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9480.bmp",
+      "label": 3
+    },
+    {
+      "index": 9489,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9490.bmp",
+      "label": 7
+    },
+    {
+      "index": 9490,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9491.bmp",
+      "label": 3
+    },
+    {
+      "index": 9494,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9495.bmp",
+      "label": 7
+    },
+    {
+      "index": 9547,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9548.bmp",
+      "label": 2
+    },
+    {
+      "index": 9554,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9555.bmp",
+      "label": 4
+    },
+    {
+      "index": 9556,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9557.bmp",
+      "label": 2
+    },
+    {
+      "index": 9563,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9564.bmp",
+      "label": 1
+    },
+    {
+      "index": 9576,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9577.bmp",
+      "label": 3
+    },
+    {
+      "index": 9580,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9581.bmp",
+      "label": 3
+    },
+    {
+      "index": 9587,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9588.bmp",
+      "label": 3
+    },
+    {
+      "index": 9596,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9597.bmp",
+      "label": 5
+    },
+    {
+      "index": 9601,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9602.bmp",
+      "label": 5
+    },
+    {
+      "index": 9606,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9607.bmp",
+      "label": 3
+    },
+    {
+      "index": 9627,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9628.bmp",
+      "label": 1
+    },
+    {
+      "index": 9643,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9644.bmp",
+      "label": 9
+    },
+    {
+      "index": 9651,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9652.bmp",
+      "label": 4
+    },
+    {
+      "index": 9653,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9654.bmp",
+      "label": 3
+    },
+    {
+      "index": 9658,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9659.bmp",
+      "label": 0
+    },
+    {
+      "index": 9664,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9665.bmp",
+      "label": 7
+    },
+    {
+      "index": 9699,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9700.bmp",
+      "label": 8
+    },
+    {
+      "index": 9707,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9708.bmp",
+      "label": 6
+    },
+    {
+      "index": 9712,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9713.bmp",
+      "label": 7
+    },
+    {
+      "index": 9713,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9714.bmp",
+      "label": 4
+    },
+    {
+      "index": 9717,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9718.bmp",
+      "label": 6
+    },
+    {
+      "index": 9720,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9721.bmp",
+      "label": 9
+    },
+    {
+      "index": 9722,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9723.bmp",
+      "label": 4
+    },
+    {
+      "index": 9728,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9729.bmp",
+      "label": 3
+    },
+    {
+      "index": 9734,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9735.bmp",
+      "label": 9
+    },
+    {
+      "index": 9737,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9738.bmp",
+      "label": 5
+    },
+    {
+      "index": 9739,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9740.bmp",
+      "label": 9
+    },
+    {
+      "index": 9747,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9748.bmp",
+      "label": 4
+    },
+    {
+      "index": 9761,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9762.bmp",
+      "label": 4
+    },
+    {
+      "index": 9786,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9787.bmp",
+      "label": 1
+    },
+    {
+      "index": 9794,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9795.bmp",
+      "label": 5
+    },
+    {
+      "index": 9808,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9809.bmp",
+      "label": 4
+    },
+    {
+      "index": 9810,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9811.bmp",
+      "label": 6
+    },
+    {
+      "index": 9831,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9832.bmp",
+      "label": 2
+    },
+    {
+      "index": 9848,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9849.bmp",
+      "label": 6
+    },
+    {
+      "index": 9851,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9852.bmp",
+      "label": 3
+    },
+    {
+      "index": 9852,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9853.bmp",
+      "label": 7
+    },
+    {
+      "index": 9878,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9879.bmp",
+      "label": 1
+    },
+    {
+      "index": 9881,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9882.bmp",
+      "label": 6
+    },
+    {
+      "index": 9883,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9884.bmp",
+      "label": 6
+    },
+    {
+      "index": 9885,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9886.bmp",
+      "label": 2
+    },
+    {
+      "index": 9893,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9894.bmp",
+      "label": 3
+    },
+    {
+      "index": 9894,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9895.bmp",
+      "label": 3
+    },
+    {
+      "index": 9895,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9896.bmp",
+      "label": 4
+    },
+    {
+      "index": 9903,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9904.bmp",
+      "label": 0
+    },
+    {
+      "index": 9923,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9924.bmp",
+      "label": 4
+    },
+    {
+      "index": 9928,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9929.bmp",
+      "label": 5
+    },
+    {
+      "index": 9955,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9956.bmp",
+      "label": 9
+    },
+    {
+      "index": 9956,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9957.bmp",
+      "label": 6
+    },
+    {
+      "index": 9976,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9977.bmp",
+      "label": 7
+    },
+    {
+      "index": 9987,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9988.bmp",
+      "label": 1
+    },
+    {
+      "index": 9993,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/9994.bmp",
+      "label": 2
+    },
+    {
+      "index": 9999,
+      "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/10000.bmp",
+      "label": 1
+    }
+  ]
+}

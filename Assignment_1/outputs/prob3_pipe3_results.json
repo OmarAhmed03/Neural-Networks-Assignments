@@ -1,0 +1,131 @@
+{
+  "created_at": "2026-04-07T00:05:57.145858+00:00",
+  "config": {
+    "data_dir": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train",
+    "labels_path": "/home/omar/Neural-Networks-Assignments/Assignment_1/outputs/pipeline2_human_labels.json",
+    "n_eval_samples": 500,
+    "upscale_size": [
+      224,
+      224
+    ],
+    "few_shot_per_class": 1,
+    "models": [
+      "qwen3.6-plus",
+      "openai/gpt-5.4-nano",
+      "xai/grok-4-fast-non-reasoning"
+    ],
+    "gemini_models": [],
+    "mistral_models": [],
+    "qwen_models": [
+      "qwen3.6-plus"
+    ],
+    "vercel_models": [
+      "openai/gpt-5.4-nano",
+      "xai/grok-4-fast-non-reasoning"
+    ],
+    "vercel_optional_models": [
+      "anthropic/claude-haiku-4.5"
+    ],
+    "qwen_base_urls": [
+      "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+      "https://dashscope.aliyuncs.com/compatible-mode/v1"
+    ],
+    "vercel_base_url": "https://ai-gateway.vercel.sh/v1",
+    "vercel_pricing_per_m_tokens": {
+      "anthropic/claude-haiku-4.5": {
+        "input": 1.0,
+        "output": 5.0
+      },
+      "openai/gpt-5.4-nano": {
+        "input": 0.2,
+        "output": 1.25
+      },
+      "xai/grok-4-fast-non-reasoning": {
+        "input": 0.2,
+        "output": 0.5
+      }
+    },
+    "vercel_budget_usd": 5.0,
+    "run_models_in_parallel": true,
+    "max_model_workers": 2,
+    "random_seed": 42,
+    "model_rate_limits": {
+      "gemini-3.1-flash-lite-preview": {
+        "rpm": 15,
+        "tpm": 250000
+      },
+      "gemini-3.1-flash-live-preview": {
+        "rpm": null,
+        "tpm": 65000
+      },
+      "mistral-large-2512": {
+        "rpm": 60,
+        "tpm": 50000
+      },
+      "mistral-small-2506": {
+        "rpm": 60,
+        "tpm": 50000
+      },
+      "qwen3.6-plus": {
+        "rpm": 60,
+        "tpm": 50000
+      },
+      "openai/gpt-5.4-nano": {
+        "rpm": 60,
+        "tpm": 120000
+      },
+      "anthropic/claude-haiku-4.5": {
+        "rpm": 60,
+        "tpm": 120000
+      },
+      "xai/grok-4-fast-non-reasoning": {
+        "rpm": 60,
+        "tpm": 120000
+      }
+    },
+    "image_token_cost": 258,
+    "prompt_token_padding": 160,
+    "throttle_safety_factor": 1.1,
+    "retry_max_attempts": 5,
+    "retry_backoff_base_sec": 2.0,
+    "retry_backoff_max_sec": 30.0,
+    "log_every": 10,
+    "model_max_images": {
+      "mistral-large-2512": 8,
+      "mistral-small-2506": 8
+    }
+  },
+  "results": [
+    {
+      "summary": {
+        "model": "qwen3.6-plus",
+        "planned_total": 500,
+        "total": 1,
+        "valid_predictions": 0,
+        "correct": 0,
+        "accuracy": 0.0,
+        "accuracy_valid_only": 0.0,
+        "invalid_or_failed": 1,
+        "retry_total": 0,
+        "avg_retries_per_request": 0.0,
+        "failed_requests": 1,
+        "aborted": true,
+        "aborted_reason": "Qwen request failed on all endpoints: Error code: 401 - {'error': {'message': 'Incorrect API key provided. For details, see: https://help.aliyun.com/zh/model-studio/error-code#apikey-error', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}, 'request_id': 'edf7af23-f722-9a2e-96ce-870ee29c8ac8'} | endpoint=https://dashscope.aliyuncs.com/compatible-mode/v1",
+        "first_error": "Qwen request failed on all endpoints: Error code: 401 - {'error': {'message': 'Incorrect API key provided. For details, see: https://help.aliyun.com/zh/model-studio/error-code#apikey-error', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}, 'request_id': 'edf7af23-f722-9a2e-96ce-870ee29c8ac8'} | endpoint=https://dashscope.aliyuncs.com/compatible-mode/v1"
+      },
+      "predictions": [
+        {
+          "sample": 1,
+          "index": 2336,
+          "filename": "/home/omar/Neural-Networks-Assignments/Assignment_1/data/Indian_Digits_Train/2337.bmp",
+          "true_label": 6,
+          "pred_label": null,
+          "raw_response": "",
+          "correct": false,
+          "retries_used": 0,
+          "error": "Qwen request failed on all endpoints: Error code: 401 - {'error': {'message': 'Incorrect API key provided. For details, see: https://help.aliyun.com/zh/model-studio/error-code#apikey-error', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}, 'request_id': 'edf7af23-f722-9a2e-96ce-870ee29c8ac8'} | endpoint=https://dashscope.aliyuncs.com/compatible-mode/v1"
+        }
+      ]
+    }
+  ]
+}

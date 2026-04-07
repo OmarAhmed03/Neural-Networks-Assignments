@@ -1,0 +1,22 @@
+[
+  {
+    "round": 1,
+    "timestamp": "2026-04-03T01:46:28.028119+00:00",
+    "newly_labelled": 30,
+    "human_total": 30,
+    "train_samples": 485,
+    "weighted_train_acc": 1.0,
+    "oracle_accuracy": 0.1014,
+    "delta_vs_prev": null
+  },
+  {
+    "round": 2,
+    "timestamp": "2026-04-03T01:48:48.434398+00:00",
+    "newly_labelled": 30,
+    "human_total": 60,
+    "train_samples": 492,
+    "weighted_train_acc": 1.0,
+    "oracle_accuracy": 0.1015,
+    "delta_vs_prev": 0.0001
+  }
+]
